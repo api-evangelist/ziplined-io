@@ -72,21 +72,143 @@ Ziplined is a LinkedIn Lead Radar founded in Utrecht in 2026. It helps businesse
 
 Everything profiled for Ziplined is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ziplined-io/](https://apis.io/providers/ziplined-io/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (13)
 
-- Ziplined API — LinkedIn engagement data API as described in the OpenAPI spec.
+- [Ziplined Account API](https://apis.io/apis/ziplined-io/ziplined-io-account-api/) — Who is asking, what is set up, and what is next.
+- [Ziplined Audiences API](https://apis.io/apis/ziplined-io/ziplined-io-audiences-api/) — The scored target groups, and their membership.
+- [Ziplined Companies API](https://apis.io/apis/ziplined-io/ziplined-io-companies-api/) — The companies those people work at.
+- [Ziplined Credits API](https://apis.io/apis/ziplined-io/ziplined-io-credits-api/) — What is left to spend on sources, and when it resets.
+- [Ziplined Engagements API](https://apis.io/apis/ziplined-io/ziplined-io-engagements-api/) — One act by one person on one post.
+- [Ziplined ICP API](https://apis.io/apis/ziplined-io/ziplined-io-icp-api/) — Who you sell to: the rules every person is scored against.
+- [Ziplined Insights API](https://apis.io/apis/ziplined-io/ziplined-io-insights-api/) — Period against period, and the series behind it.
+- [Ziplined Integrations API](https://apis.io/apis/ziplined-io/ziplined-io-integrations-api/) — Where syncs send people: webhook, email, Slack and app destinations.
+- [Ziplined People API](https://apis.io/apis/ziplined-io/ziplined-io-people-api/) — The people in your workspace, and what you sent them.
+- [Ziplined Posts API](https://apis.io/apis/ziplined-io/ziplined-io-posts-api/) — Your own posts and their numbers.
+- [Ziplined Scans API](https://apis.io/apis/ziplined-io/ziplined-io-scans-api/) — One-off scans of links or phrases, and their results.
+- [Ziplined Sources API](https://apis.io/apis/ziplined-io/ziplined-io-sources-api/) — What your radar collects from.
+- [Ziplined Views API](https://apis.io/apis/ziplined-io/ziplined-io-views-api/) — The saved views of the app, and who is in a hand-picked one.
 
-_These APIs get their own pages on APIs.io at the next catalog build, and this README is re-rendered with links when they do._
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Ziplined Io Webhooks](https://apis.io/asyncapis/ziplined-io/ziplined-io-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Ziplined Agentic Access](https://apis.io/agentic-access/ziplined-io/ziplined-io-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [Confirmation](https://apis.io/schemas/ziplined-io/ziplined-io-confirmation/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ziplined Io Context](https://apis.io/jsonld/ziplined-io/ziplined-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Ziplined API Rules](https://apis.io/rules/ziplined-io/ziplined-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Ziplined Authentication](https://apis.io/security/ziplined-io/ziplined-io-authentication/)
+- [Ziplined Domain Security](https://apis.io/security/ziplined-io/ziplined-io-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Ziplined Scopes](https://apis.io/scopes/ziplined-io/ziplined-io-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Ziplined Plans Pricing](https://apis.io/plans/ziplined-io/ziplined-io-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Ziplined Rate Limits](https://apis.io/rate-limits/ziplined-io/ziplined-io-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://ziplined.io/)
+- [Documentation](https://docs.ziplined.io/)
+- [Getting started](https://docs.ziplined.io/api/quickstart)
+- [API reference](https://ziplined.io/guides)
+- [Pricing](https://ziplined.io/pricing)
+- [Sign up](https://app.ziplined.io/sign-up?plan=solo)
+- [Changelog](https://docs.ziplined.io/changelog)
+- [Terms of service](https://ziplined.io/terms)
+- [Privacy policy](https://ziplined.io/privacy)
+- [GitHub](https://github.com/ziplined)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/ziplined-io/](https://apis.io/providers/ziplined-io/).
+**Kin Score 62.3** — strong · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 64.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 50.5 |
+| Developer ergonomics | 46.9 |
+| Access clarity | 51.5 |
+
+**Agent readiness 76.2** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
+
+**Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ziplined-io/](https://apis.io/providers/ziplined-io/).
 
 ## How this profile is made
 
